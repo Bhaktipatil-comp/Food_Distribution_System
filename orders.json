@@ -1,0 +1,16 @@
+[
+    {
+        "category": "Veg",
+        "quantity": 5,
+        "location": "panvel",
+        "mobile": "1515236598",
+        "status": "CONFIRMED"
+    },
+    {
+        "category": "Veg",
+        "quantity": 1,
+        "location": "panvel",
+        "mobile": "1236547899",
+        "status": "CANCELLED"
+    }
+]
